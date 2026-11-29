@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Feira Mãos da Vila | 12 de dezembro de 2026</title>
+  <meta name="description" content="Feira de artesanato Mãos da Vila: 12 de dezembro de 2026, das 10h às 18h, na Praça das Araucárias, Vila Nova. Entrada gratuita.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23E4572E'/%3E%3Ctext x='50' y='66' font-size='52' text-anchor='middle'%3E%F0%9F%A7%B5%3C/text%3E%3C/svg%3E">
+  <style>
+    :root {
+      --terracota: #D9482B;
+      --mostarda: #F2B134;
+      --turquesa: #1F9E96;
+      --rosa: #E86A92;
+      --creme: #FFF6E5;
+      --marrom: #3B2A20;
+      --branco: #FFFFFF;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+      background: var(--creme);
+      color: var(--marrom);
+      line-height: 1.6;
+    }
+    a { color: var(--terracota); }
+    .container { width: min(1050px, 100% - 2rem); margin-inline: auto; }
+
+    /* Navegação */
+    nav { background: var(--marrom); position: sticky; top: 0; z-index: 10; }
+    nav ul { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: .25rem 1.25rem; padding: .7rem 1rem; }
+    nav a { color: var(--creme); text-decoration: none; font-weight: bold; font-size: .95rem; padding: .25rem .5rem; border-radius: 6px; }
+    nav a:hover, nav a:focus { background: var(--mostarda); color: var(--marrom); }
+
+    /* Topo */
+    header.hero {
+      background: var(--terracota);
+      color: var(--branco);
+      text-align: center;
+      padding: 3rem 1rem 4.5rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .bandeirinhas { display: block; width: 100%; height: 48px; margin-bottom: 1rem; }
+    .hero .selo {
+      display: inline-block; background: var(--mostarda); color: var(--marrom);
+      font-weight: bold; padding: .3rem 1rem; border-radius: 999px; margin-bottom: 1rem;
+      letter-spacing: .05em; text-transform: uppercase; font-size: .85rem;
+    }
+    .hero h1 { font-size: clamp(2.2rem, 7vw, 4rem); line-height: 1.1; margin-bottom: .75rem; }
+    .hero p.sub { font-size: clamp(1.05rem, 3vw, 1.35rem); max-width: 40rem; margin: 0 auto 1.5rem; }
+    .chips { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; }
+    .chip { background: var(--creme); color: var(--marrom); padding: .55rem 1.1rem; border-radius: 999px; font-weight: bold; }
+    .onda { position: absolute; bottom: -1px; left: 0; width: 100%; height: 40px; }
+
+    section { padding: 3rem 0; }
+    h2 { font-size: clamp(1.6rem, 5vw, 2.2rem); margin-bottom: .5rem; color: var(--terracota); }
+    h2::after { content: ""; display: block; width: 70px; height: 6px; border-radius: 3px; margin-top: .4rem;
+      background: linear-gradient(90deg, var(--mostarda), var(--turquesa), var(--rosa)); }
+    .intro { margin-bottom: 1.5rem; max-width: 42rem; }
+
+    /* Cartões de informação */
+    .grade { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+    .cartao { background: var(--branco); border-radius: 18px; padding: 1.4rem; border-top: 8px solid var(--mostarda); box-shadow: 0 4px 0 rgba(59,42,32,.12); }
+    .cartao:nth-child(2) { border-top-color: var(--turquesa); }
+    .cartao:nth-child(3) { border-top-color: var(--rosa); }
+    .cartao:nth-child(4) { border-top-color: var(--terracota); }
+    .cartao .icone { font-size: 2rem; display: block; margin-bottom: .3rem; }
+    .cartao h3 { font-size: 1.1rem; margin-bottom: .25rem; }
+
+    /* Programação */
+    .linha-tempo { list-style: none; border-left: 6px solid var(--turquesa); margin-left: .5rem; padding-left: 1.25rem; }
+    .linha-tempo li { position: relative; background: var(--branco); border-radius: 14px; padding: 1rem 1.25rem; margin-bottom: 1rem; box-shadow: 0 3px 0 rgba(59,42,32,.1); }
+    .linha-tempo li::before { content: ""; position: absolute; left: -2.1rem; top: 1.3rem; width: 18px; height: 18px; border-radius: 50%; background: var(--mostarda); border: 4px solid var(--creme); outline: 3px solid var(--turquesa); }
+    .hora { display: inline-block; background: var(--terracota); color: var(--branco); font-weight: bold; padding: .1rem .7rem; border-radius: 999px; margin-bottom: .3rem; }
+    .aviso { background: #FFF0C2; border: 3px dashed var(--mostarda); border-radius: 14px; padding: 1rem 1.25rem; margin-top: 1rem; }
+    .aviso strong { color: var(--terracota); }
+
+    /* Expositores */
+    .expositores { background: var(--turquesa); color: var(--branco); }
+    .expositores h2 { color: var(--branco); }
+    .expositores h2::after { background: var(--mostarda); }
+    .expositores .cartao { color: var(--marrom); text-align: center; border-top: none; }
+    .expositores .cartao .icone { font-size: 2.6rem; }
+
+    /* Local */
+    .local-caixa { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); align-items: center; }
+    .mapa-ilustrativo { background: var(--branco); border-radius: 18px; padding: 1rem; box-shadow: 0 4px 0 rgba(59,42,32,.12); }
+    .mapa-ilustrativo svg { width: 100%; height: auto; display: block; }
+    .mapa-ilustrativo figcaption { font-size: .85rem; text-align: center; margin-top: .4rem; }
+    address { font-style: normal; font-size: 1.15rem; }
+
+    /* Contato */
+    .contato { background: var(--rosa); color: var(--branco); text-align: center; }
+    .contato h2 { color: var(--branco); }
+    .contato h2::after { margin-inline: auto; background: var(--creme); }
+    .email { display: inline-block; background: var(--creme); color: var(--marrom); font-weight: bold; padding: .6rem 1.2rem; border-radius: 999px; margin: .75rem 0; word-break: break-all; }
+    .contato small { display: block; max-width: 38rem; margin-inline: auto; }
+
+    footer { background: var(--marrom); color: var(--creme); text-align: center; padding: 1.5rem 1rem; font-size: .95rem; }
+
+    @media (max-width: 520px) {
+      nav ul { gap: .1rem .5rem; }
+      nav a { font-size: .85rem; }
+      section { padding: 2.25rem 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav aria-label="Menu principal">
+    <ul>
+      <li><a href="#info">Informações</a></li>
+      <li><a href="#programacao">Programação</a></li>
+      <li><a href="#expositores">Expositores</a></li>
+      <li><a href="#local">Como chegar</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero">
+    <svg class="bandeirinhas" viewBox="0 0 600 48" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 6 Q300 40 600 6" fill="none" stroke="#3B2A20" stroke-width="2"/>
+      <g>
+        <polygon points="20,10 50,14 33,40" fill="#F2B134"/>
+        <polygon points="80,18 110,22 93,46" fill="#1F9E96"/>
+        <polygon points="140,24 170,26 153,48" fill="#E86A92"/>
+        <polygon points="200,28 230,29 213,48" fill="#FFF6E5"/>
+        <polygon points="260,30 290,30 273,48" fill="#F2B134"/>
+        <polygon points="320,30 350,29 333,48" fill="#1F9E96"/>
+        <polygon points="380,28 410,26 393,48" fill="#E86A92"/>
+        <polygon points="440,24 470,22 453,46" fill="#FFF6E5"/>
+        <polygon points="500,18 530,14 513,40" fill="#F2B134"/>
+        <polygon points="555,12 585,8 568,34" fill="#1F9E96"/>
+      </g>
+    </svg>
+    <div class="container">
+      <span class="selo">Feira de artesanato</span>
+      <h1>Feira Mãos da Vila</h1>
+      <p class="sub">Um dia inteiro de cores, texturas e criatividade feitas à mão. Venha conhecer, aprender e se encantar!</p>
+      <div class="chips">
+        <span class="chip">📅 12 de dezembro de 2026</span>
+        <span class="chip">🕙 Das 10h às 18h</span>
+        <span class="chip">🎟️ Entrada gratuita</span>
+      </div>
+    </div>
+    <svg class="onda" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 20 Q150 0 300 20 T600 20 T900 20 T1200 20 V40 H0 Z" fill="#FFF6E5"/>
+    </svg>
+  </header>
+
+  <main>
+    <section id="info">
+      <div class="container">
+        <h2>O que você precisa saber</h2>
+        <p class="intro">A Feira Mãos da Vila reúne artesãos e artesãs para um sábado de arte, música e aprendizado. Confira o essencial:</p>
+        <div class="grade">
+          <article class="cartao">
+            <span class="icone" aria-hidden="true">📅</span>
+            <h3>Quando</h3>
+            <p>Sábado, 12 de dezembro de 2026</p>
+          </article>
+          <article class="cartao">
+            <span class="icone" aria-hidden="true">🕙</span>
+            <h3>Horário</h3>
+            <p>Das 10h às 18h</p>
+          </article>
+          <article class="cartao">
+            <span class="icone" aria-hidden="true">📍</span>
+            <h3>Onde</h3>
+            <p>Praça das Araucárias, 100 – Vila Nova</p>
+          </article>
+          <article class="cartao">
+            <span class="icone" aria-hidden="true">🎟️</span>
+            <h3>Entrada</h3>
+            <p><strong>Gratuita</strong> para todas as pessoas</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="programacao" style="background:#FFEBC7;">
+      <div class="container">
+        <h2>Programação</h2>
+        <p class="intro">Atividades disponíveis ao longo do dia (12/12/2026):</p>
+        <ol class="linha-tempo">
+          <li>
+            <span class="hora">10h</span>
+            <h3>Abertura</h3>
+            <p>A feira abre as portas e os expositores apresentam suas peças ao público.</p>
+          </li>
+          <li>
+            <span class="hora">14h</span>
+            <h3>Oficina de dobradura</h3>
+            <p>Aprenda a criar peças de papel dobrado com orientação de quem entende do assunto.</p>
+            <div class="aviso">
+              <strong>Atenção: 20 vagas.</strong> As vagas são preenchidas <strong>por ordem de chegada no local</strong>. <strong>Não há inscrição pelo site.</strong> Chegue com antecedência!
+            </div>
+          </li>
+          <li>
+            <span class="hora">16h</span>
+            <h3>Apresentação musical</h3>
+            <p>Música ao vivo para fechar a tarde com alegria.</p>
+          </li>
+        </ol>
+        <p>A feira segue aberta até as 18h.</p>
+      </div>
+    </section>
+
+    <section id="expositores" class="expositores">
+      <div class="container">
+        <h2>Expositores</h2>
+        <p class="intro">Quatro tipos de artesanato para você conhecer e levar para casa:</p>
+        <div class="grade">
+          <article class="cartao"><span class="icone" aria-hidden="true">🏺</span><h3>Cerâmica</h3><p>Vasos, canecas e peças modeladas à mão.</p></article>
+          <article class="cartao"><span class="icone" aria-hidden="true">🧵</span><h3>Bordados</h3><p>Linhas e cores em desenhos delicados.</p></article>
+          <article class="cartao"><span class="icone" aria-hidden="true">📿</span><h3>Bijuterias</h3><p>Colares, brincos e pulseiras artesanais.</p></article>
+          <article class="cartao"><span class="icone" aria-hidden="true">🏡</span><h3>Decoração artesanal</h3><p>Itens únicos para deixar a casa com personalidade.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="local">
+      <div class="container">
+        <h2>Como chegar</h2>
+        <div class="local-caixa">
+          <div>
+            <address>
+              <strong>Praça das Araucárias, 100</strong><br>
+              Vila Nova
+            </address>
+            <p style="margin-top:.75rem;">A feira acontece ao ar livre na praça, com entrada gratuita e aberta ao público das 10h às 18h.</p>
+          </div>
+          <figure class="mapa-ilustrativo">
+            <svg viewBox="0 0 320 200" role="img" aria-label="Ilustração esquemática da praça com barracas ao redor">
+              <rect width="320" height="200" rx="12" fill="#E7F5EE"/>
+              <rect x="0" y="85" width="320" height="30" fill="#D8CDBB"/>
+              <rect x="125" y="0" width="30" height="200" fill="#D8CDBB"/>
+              <rect x="170" y="15" width="130" height="62" rx="10" fill="#9ED6A8"/>
+              <rect x="20" y="15" width="90" height="62" rx="10" fill="#F6E1A8"/>
+              <rect x="20" y="125" width="90" height="60" rx="10" fill="#F6E1A8"/>
+              <circle cx="235" cy="155" r="40" fill="#9ED6A8"/>
+              <g fill="#D9482B"><rect x="190" y="30" width="22" height="14" rx="3"/><rect x="222" y="30" width="22" height="14" rx="3"/><rect x="254" y="30" width="22" height="14" rx="3"/></g>
+              <g fill="#1F9E96"><rect x="190" y="52" width="22" height="14" rx="3"/><rect x="222" y="52" width="22" height="14" rx="3"/></g>
+              <text x="235" y="160" font-size="11" text-anchor="middle" fill="#3B2A20" font-weight="bold">Praça das</text>
+              <text x="235" y="173" font-size="11" text-anchor="middle" fill="#3B2A20" font-weight="bold">Araucárias</text>
+              <text x="235" y="127" font-size="22" text-anchor="middle">📍</text>
+            </svg>
+            <figcaption>Ilustração esquemática, sem escala.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="contato">
+      <div class="container">
+        <h2>Contato</h2>
+        <p>Dúvidas sobre a feira? Fale com a organização:</p>
+        <span class="email">organizacao@maosdavila.example</span>
+        <small>Contato demonstrativo: endereços terminados em .example não recebem mensagens.</small>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Projeto acadêmico - empresa e informações fictícias.</p>
+  </footer>
+
+</body>
+</html>
