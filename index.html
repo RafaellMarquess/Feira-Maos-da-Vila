@@ -27,13 +27,11 @@
     a { color: var(--terracota); }
     .container { width: min(1050px, 100% - 2rem); margin-inline: auto; }
 
-    /* Navegação */
     nav { background: var(--marrom); position: sticky; top: 0; z-index: 10; }
     nav ul { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: .25rem 1.25rem; padding: .7rem 1rem; }
     nav a { color: var(--creme); text-decoration: none; font-weight: bold; font-size: .95rem; padding: .25rem .5rem; border-radius: 6px; }
     nav a:hover, nav a:focus { background: var(--mostarda); color: var(--marrom); }
 
-    /* Topo */
     header.hero {
       background: var(--terracota);
       color: var(--branco);
@@ -60,7 +58,6 @@
       background: linear-gradient(90deg, var(--mostarda), var(--turquesa), var(--rosa)); }
     .intro { margin-bottom: 1.5rem; max-width: 42rem; }
 
-    /* Cartões de informação */
     .grade { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
     .cartao { background: var(--branco); border-radius: 18px; padding: 1.4rem; border-top: 8px solid var(--mostarda); box-shadow: 0 4px 0 rgba(59,42,32,.12); }
     .cartao:nth-child(2) { border-top-color: var(--turquesa); }
@@ -69,7 +66,6 @@
     .cartao .icone { font-size: 2rem; display: block; margin-bottom: .3rem; }
     .cartao h3 { font-size: 1.1rem; margin-bottom: .25rem; }
 
-    /* Programação */
     .linha-tempo { list-style: none; border-left: 6px solid var(--turquesa); margin-left: .5rem; padding-left: 1.25rem; }
     .linha-tempo li { position: relative; background: var(--branco); border-radius: 14px; padding: 1rem 1.25rem; margin-bottom: 1rem; box-shadow: 0 3px 0 rgba(59,42,32,.1); }
     .linha-tempo li::before { content: ""; position: absolute; left: -2.1rem; top: 1.3rem; width: 18px; height: 18px; border-radius: 50%; background: var(--mostarda); border: 4px solid var(--creme); outline: 3px solid var(--turquesa); }
@@ -77,21 +73,18 @@
     .aviso { background: #FFF0C2; border: 3px dashed var(--mostarda); border-radius: 14px; padding: 1rem 1.25rem; margin-top: 1rem; }
     .aviso strong { color: var(--terracota); }
 
-    /* Expositores */
     .expositores { background: var(--turquesa); color: var(--branco); }
     .expositores h2 { color: var(--branco); }
     .expositores h2::after { background: var(--mostarda); }
     .expositores .cartao { color: var(--marrom); text-align: center; border-top: none; }
     .expositores .cartao .icone { font-size: 2.6rem; }
 
-    /* Local */
     .local-caixa { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); align-items: center; }
     .mapa-ilustrativo { background: var(--branco); border-radius: 18px; padding: 1rem; box-shadow: 0 4px 0 rgba(59,42,32,.12); }
     .mapa-ilustrativo svg { width: 100%; height: auto; display: block; }
     .mapa-ilustrativo figcaption { font-size: .85rem; text-align: center; margin-top: .4rem; }
     address { font-style: normal; font-size: 1.15rem; }
 
-    /* Contato */
     .contato { background: var(--rosa); color: var(--branco); text-align: center; }
     .contato h2 { color: var(--branco); }
     .contato h2::after { margin-inline: auto; background: var(--creme); }
