@@ -24,6 +24,3 @@ Para um cenário real de publicação, o domínio sugerido seria `www.maosdavila
 4. **Segurança:** Ativação da opção *Enforce HTTPS* após a propagação do DNS.
 
 *(Nota: Como se trata de um projeto fictício, o domínio não foi registrado e nenhum arquivo `CNAME` foi adicionado ao repositório).*
-
-## Problemas resolvidos no desenvolvimento
-- **[Coloque aqui o problema que vocês tiveram]:** [E como resolveram. Ex: *O CSS não carregava no GitHub Pages porque o arquivo principal estava como `Index.html` com letra maiúscula; renomeamos para `index.html` e o site normalizou.*]
